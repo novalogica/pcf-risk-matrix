@@ -1,0 +1,54 @@
+.risk-matrix-container {
+  position: relative;
+}
+
+.risk-matrix-grid {
+  position: relative;
+  display: grid;
+  border: 1px solid #ccc;
+}
+
+.risk-matrix-axis-x {
+  position: absolute;
+  left: 50px;
+  display: flex;
+}
+
+.risk-matrix-axis-x-ITEM {
+  position: absolute;
+}
+
+.risk-matrix-axis-y {
+  position: absolute;
+  top: 30px;
+  left: 27px;
+  width: 20px;
+}
+
+.risk-matrix-axis-y-item {
+  position: absolute;
+  transform: translateY(50%);
+  width: 100%;
+}
+
+.risk-matrix-label-x {
+  position: absolute;
+  transform: translateX(-50%);
+}
+
+.risk-matrix-label-y {
+  position: absolute;
+  left: -35px;
+  width: 100px;
+  transform: translateY(-50%) rotate(-90deg);
+}
+
+.riskBuble {
+  position: absolute;
+  display: flex;
+}
+
+.riskBuble:hover {
+  transform: scale(1.25);
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.3);
+}

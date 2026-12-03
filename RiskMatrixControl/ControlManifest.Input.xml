@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control 
+    namespace="novalogica" 
+    constructor="RiskMatrixControl" 
+    version="1.0.4" 
+    display-name-key="RiskMatrixControl" 
+    description-key="" 
+    control-type="virtual"
+  >
+
+    <data-set name="dataset" display-name-key="Dataset" />
+
+    <property 
+      name="gridSize" 
+      display-name-key="Grid Size" 
+      of-type="Whole.None" 
+      usage="input" 
+      required="false"
+      default-value="4"
+    />
+
+    <property 
+      name="axisStartIndex" 
+      display-name-key="Axis Start Index" 
+      of-type="OptionSet" 
+      usage="input" 
+      required="true"
+      default-value="1"
+    >
+      <value name="0" display-name-key="Starts at 0">0</value>
+      <value name="1" display-name-key="Starts at 1">1</value>
+    </property>
+
+    <property 
+      name="colorFieldSchemaName" 
+      display-name-key="Color Field Logical Name" 
+      of-type="SingleLine.Text" 
+      usage="input" 
+      required="false"
+    />
+
+    
+       <property 
+      name="cellColorConfiguration" 
+      display-name-key="Cell Color Configuration" 
+      of-type="SingleLine.TextArea" 
+      usage="input" 
+      required="false"
+    />
+
+
+    <property 
+      name="probabilityFieldSchemaName" 
+      display-name-key="X Field Logical Name" 
+      of-type="SingleLine.Text" 
+      usage="input" 
+      required="true"
+    />
+
+    <property 
+      name="severityFieldSchemaName" 
+      display-name-key="Y Field Logical Name" 
+      of-type="SingleLine.Text" 
+      usage="input" 
+      required="true"
+    />
+
+        <property
+      name="xAxisLabel" 
+      display-name-key="X Axis Label" 
+      of-type="SingleLine.Text" 
+      usage="input" 
+      required="false"
+      default-value="PROBABILITY"
+    />
+
+    <property 
+      name="yAxisLabel" 
+      display-name-key="Y Axis Label" 
+      of-type="SingleLine.Text" 
+      usage="input" 
+      required="false"
+      default-value="IMPACT/SEVERITY"
+    />
+
+
+    <property 
+      name="idFieldSchemaName" 
+      display-name-key="Id Field Logical Name" 
+      of-type="SingleLine.Text" 
+      usage="input" 
+      required="true"
+    />
+
+    <property 
+      name="descriptionFieldSchemaName" 
+      display-name-key="Description Field Logical Name" 
+      of-type="SingleLine.Text" 
+      usage="input" 
+      required="true"
+    />
+
+    <property 
+      name="cellSize" 
+      display-name-key="Cell Size" 
+      of-type="Whole.None" 
+      usage="input" 
+      required="false"
+      default-value="100"
+    />
+    <resources>
+      <code path="index.ts" order="1"/>
+      <css path="styles.css" order="1" />
+      <platform-library name="React" version="16.14.0" />
+      <platform-library name="Fluent" version="9.46.2" />
+      <resx path="strings/RiskMatrixControl.1033.resx" version="1.0.0" />
+    </resources>
+    <feature-usage>
+      <uses-feature name="Utility" required="true" />
+      <uses-feature name="WebAPI" required="true" />
+    </feature-usage>
+  </control>
+</manifest>
